@@ -21,7 +21,7 @@ export const LandingPage: React.FC = () => {
         <HeroSection />
         <ServicesSection />
         <FeaturesSection />
-        <TeamSection />
+
         <HowItWorksSection />
         <TestimonialsSection />
         <CTASection />
