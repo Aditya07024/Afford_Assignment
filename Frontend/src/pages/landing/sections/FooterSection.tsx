@@ -72,10 +72,10 @@ export const FooterSection: React.FC = () => {
             </p>
             {/* Contact Info */}
             <div className="space-y-3 text-sm">
-              <div className="flex items-start gap-3">
+              {/* <div className="flex items-start gap-3">
                 <Phone className="w-5 h-5 text-primary-500 flex-shrink-0 mt-0.5" />
                 <span> 7300586001</span>
-              </div>
+              </div> */}
               <div className="flex items-start gap-3">
                 <Mail className="w-5 h-5 text-primary-500 flex-shrink-0 mt-0.5" />
                 <span>totalfix27x7@totalfix27x7.in</span>
